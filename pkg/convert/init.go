@@ -84,6 +84,24 @@ func InitConvertors(checkGroupKind util.CheckGroupKindFunc, listTenantCRDs ListT
 			Kind:  "TokenReview",
 		}: NewCrossReferenceConverter(defaultConvertor, NewTokenReviewTransformer()),
 
+		// OpenShift resources
+		{
+			Group: "project.openshift.io",
+			Kind:  "Project",
+		}: NewCrossReferenceConverter(defaultConvertor, NewProjectTransformer()),
+		{
+			Group: "route.openshift.io",
+			Kind:  "Route",
+		}: NewCrossReferenceConverter(defaultConvertor, NewRouteTransformer()),
+		{
+			Group: "security.openshift.io",
+			Kind:  "SecurityContextConstraints",
+		}: NewCrossReferenceConverter(defaultConvertor, NewSecurityContextConstraintsTransformer()),
+		{
+			Group: "oauth.openshift.io",
+			Kind:  "OAuthClient",
+		}: NewCrossReferenceConverter(defaultConvertor, NewOAuthClientTransformer()),
+
 		// resources with nope convertor:
 		{
 			Group: "scheduling.k8s.io",

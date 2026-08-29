@@ -1,4 +1,42 @@
-.idea
-_output
-bin
-.vscode
+```
+# Build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+vendor/
+
+# Logs
+*.log
+
+# Test coverage
+coverage/
+htmlcov/
+.coverage
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go-specific
+*.test
+*.prof
+cover.out
+```
